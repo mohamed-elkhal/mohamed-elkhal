@@ -3,7 +3,7 @@
 🎓 **Développement Digital** Student at **CMC Dakhla** (Cité des Métiers et des Compétences)  
 💻 Aspiring **Full-Stack Web Developer** | Co-creator of **CodeDarija**  
 🌱 Currently practicing **JavaScript, React.js, Node.js, Express.js & Python (OOP)**  
-💼 Open to **Web Development Internships (Stage)** — Dakhla or Remote  
+💼 Open to **Web Development Internships (Stage)** — Dakhla/Taroudant or Remote  
 
 ---
 

@@ -27,7 +27,7 @@
 
 ## 🚀 Featured Projects
 
-- **[CodeDarija](https://codedarija.netlify.app/)** — Collaborative web platform built with peers at CMC Dakhla to help Moroccan learners understand programming and web development (HTML, CSS, JavaScript) in Darija.
+- **[CodeDarija](https://codedarija-v.netlify.app/)** — Collaborative web platform built with peers at CMC Dakhla to help Moroccan learners understand programming and web development (HTML, CSS, JavaScript) in Darija.
 - **[Mafia-Game-Python](https://github.com/mohamed-elkhal/Mafia-Game-Python)** — Console-based interactive Mafia game built with Python to practice logic, game state management, and Object-Oriented Programming.
 - **Responsive UI Templates** — Collection of static web pages and layouts built with HTML5, CSS3, and Bootstrap.
 

@@ -36,6 +36,7 @@
 ## 📊 GitHub Stats
 
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=mohamed-elkhal&theme=tokyonight" alt="Mohamed's GitHub Stats" />
+
 ---
 
 ## 📫 Connect with Me
